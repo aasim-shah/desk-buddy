@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Build output and flash dumps (a flash dump contains your Wi-Fi password)
+build/
+*.bin
+
+# Python
+.venv/
+__pycache__/
+
+# Speech models
+models/
+
+*.log
+.DS_Store

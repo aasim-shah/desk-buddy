@@ -1,0 +1,6 @@
+faster-whisper==1.2.1
+numpy
+anthropic
+sherpa-onnx==2.0.4
+piper-tts==1.9.2
+pyserial

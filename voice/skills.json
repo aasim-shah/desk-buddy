@@ -1,0 +1,17 @@
+{
+  "skills": [
+    {
+      "name": "nod",
+      "phrases": ["nod", "nod your head", "nod yes", "سر ہلاؤ", "سر ہلاو", "ہاں میں سر ہلاؤ", "सर हिलाओ", "सिर हिलाओ", "हाँ में सिर हिलाओ"],
+      "word": "nod",
+      "reply": ""
+    },
+    {
+      "name": "blink_one_eye",
+      "phrases": ["blink one eye", "blink an eye", "wink", "wink one eye", "ایک آنکھ جھپکاؤ", "ایک آنکھ مارو", "آنکھ مارو", "एक आँख झपकाओ", "एक आँख मारो", "आँख मारो"],
+      "word": "blink_one_eye",
+      "reply": ""
+    }
+  ],
+  "notes": []
+}
